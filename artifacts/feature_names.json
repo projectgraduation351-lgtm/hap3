@@ -1,0 +1,22 @@
+[
+  "Age",
+  "Gender",
+  "Heart_rate",
+  "Systolic_BP",
+  "Diastolic_BP",
+  "Blood_sugar",
+  "CK_MB",
+  "Troponin",
+  "Pulse_Pressure",
+  "MAP",
+  "Shock_Index",
+  "Rate_Pressure_Product",
+  "log_CK_MB",
+  "log_Troponin",
+  "Troponin_x_CKMB",
+  "log_Troponin_x_log_CKMB",
+  "High_Troponin_Flag",
+  "High_CKMB_Flag",
+  "High_Blood_Sugar_Flag",
+  "Hypertension_Flag"
+]
