@@ -1,0 +1,168 @@
+{
+  "best_model": "Soft Voting Ensemble",
+  "target": "Result",
+  "positive_label": "positive",
+  "negative_label": "negative",
+  "dataset_path": "/content/Medicaldataset.csv",
+  "n_samples": 1319,
+  "n_features": 20,
+  "feature_names": [
+    "Age",
+    "Gender",
+    "Heart_rate",
+    "Systolic_BP",
+    "Diastolic_BP",
+    "Blood_sugar",
+    "CK_MB",
+    "Troponin",
+    "Pulse_Pressure",
+    "MAP",
+    "Shock_Index",
+    "Rate_Pressure_Product",
+    "log_CK_MB",
+    "log_Troponin",
+    "Troponin_x_CKMB",
+    "log_Troponin_x_log_CKMB",
+    "High_Troponin_Flag",
+    "High_CKMB_Flag",
+    "High_Blood_Sugar_Flag",
+    "Hypertension_Flag"
+  ],
+  "test_metrics": {
+    "accuracy": 0.9848,
+    "auc": 0.9972,
+    "sensitivity": 0.9877,
+    "specificity": 0.9804,
+    "precision": 0.9877,
+    "f1": 0.9877,
+    "confusion_matrix": [
+      [
+        100,
+        2
+      ],
+      [
+        2,
+        160
+      ]
+    ],
+    "n_test": 264
+  },
+  "cv_summary": {
+    "accuracy": {
+      "mean": 0.9855944945639601,
+      "std": 0.009248403186912179
+    },
+    "auc": {
+      "mean": 0.9965127087872186,
+      "std": 0.004173926849498907
+    },
+    "recall": {
+      "mean": 0.9851851851851852,
+      "std": 0.014397412086037774
+    },
+    "precision": {
+      "mean": 0.9913847178722535,
+      "std": 0.007803065249356622
+    },
+    "f1": {
+      "mean": 0.9881975638760284,
+      "std": 0.007691017735602878
+    },
+    "balanced_accuracy": {
+      "mean": 0.9857102396514161,
+      "std": 0.008622912798679324
+    }
+  },
+  "all_models": [
+    {
+      "Model": "Soft Voting Ensemble",
+      "Accuracy": 0.9848484848484849,
+      "AUC": 0.9971556523844105,
+      "Sensitivity": 0.9876543209876543,
+      "Specificity": 0.9803921568627451,
+      "Precision": 0.9876543209876543,
+      "F1": 0.9876543209876543
+    },
+    {
+      "Model": "LightGBM",
+      "Accuracy": 0.9848484848484849,
+      "AUC": 0.9947954490438151,
+      "Sensitivity": 0.9876543209876543,
+      "Specificity": 0.9803921568627451,
+      "Precision": 0.9876543209876543,
+      "F1": 0.9876543209876543
+    },
+    {
+      "Model": "XGBoost",
+      "Accuracy": 0.9848484848484849,
+      "AUC": 0.9886831275720165,
+      "Sensitivity": 0.9876543209876543,
+      "Specificity": 0.9803921568627451,
+      "Precision": 0.9876543209876543,
+      "F1": 0.9876543209876543
+    },
+    {
+      "Model": "Gradient Boosting",
+      "Accuracy": 0.9848484848484849,
+      "AUC": 0.9845376422173808,
+      "Sensitivity": 0.9876543209876543,
+      "Specificity": 0.9803921568627451,
+      "Precision": 0.9876543209876543,
+      "F1": 0.9876543209876543
+    },
+    {
+      "Model": "Random Forest",
+      "Accuracy": 0.9810606060606061,
+      "AUC": 0.9980029048656499,
+      "Sensitivity": 0.9814814814814815,
+      "Specificity": 0.9803921568627451,
+      "Precision": 0.9875776397515528,
+      "F1": 0.9845201238390093
+    },
+    {
+      "Model": "Extra Trees",
+      "Accuracy": 0.9810606060606061,
+      "AUC": 0.9962176228516098,
+      "Sensitivity": 0.9814814814814815,
+      "Specificity": 0.9803921568627451,
+      "Precision": 0.9875776397515528,
+      "F1": 0.9845201238390093
+    },
+    {
+      "Model": "Hist Gradient Boosting",
+      "Accuracy": 0.9810606060606061,
+      "AUC": 0.9847494553376905,
+      "Sensitivity": 0.9814814814814815,
+      "Specificity": 0.9803921568627451,
+      "Precision": 0.9875776397515528,
+      "F1": 0.9845201238390093
+    },
+    {
+      "Model": "Logistic Regression",
+      "Accuracy": 0.9734848484848485,
+      "AUC": 0.9921931735657226,
+      "Sensitivity": 0.9691358024691358,
+      "Specificity": 0.9803921568627451,
+      "Precision": 0.9874213836477987,
+      "F1": 0.9781931464174455
+    },
+    {
+      "Model": "MLP Neural Network",
+      "Accuracy": 0.9734848484848485,
+      "AUC": 0.9889857177438877,
+      "Sensitivity": 0.9753086419753086,
+      "Specificity": 0.9705882352941176,
+      "Precision": 0.9813664596273292,
+      "F1": 0.978328173374613
+    },
+    {
+      "Model": "SVC RBF",
+      "Accuracy": 0.9621212121212122,
+      "AUC": 0.9929799080125877,
+      "Sensitivity": 0.9506172839506173,
+      "Specificity": 0.9803921568627451,
+      "Precision": 0.9871794871794872,
+      "F1": 0.9685534591194969
+    }
+  ]
+}
