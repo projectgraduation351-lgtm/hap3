@@ -1,9 +1,8 @@
 {
-  "best_model": "Soft Voting Ensemble",
+  "best_model": "Gradient Boosting",
   "target": "Result",
   "positive_label": "positive",
   "negative_label": "negative",
-  "dataset_path": "/content/Medicaldataset.csv",
   "n_samples": 1319,
   "n_features": 20,
   "feature_names": [
@@ -28,9 +27,15 @@
     "High_Blood_Sugar_Flag",
     "Hypertension_Flag"
   ],
+  "thresholds": {
+    "ckmb_median": 2.85,
+    "troponin_median": 0.014
+  },
+  "numpy_version": "2.0.2",
+  "sklearn_version": "1.6.1",
   "test_metrics": {
     "accuracy": 0.9848,
-    "auc": 0.9972,
+    "auc": 0.9844,
     "sensitivity": 0.9877,
     "specificity": 0.9804,
     "precision": 0.9877,
@@ -49,62 +54,35 @@
   },
   "cv_summary": {
     "accuracy": {
-      "mean": 0.9855944945639601,
-      "std": 0.009248403186912179
+      "mean": 0.9871038630580615,
+      "std": 0.011277454507652444
     },
     "auc": {
-      "mean": 0.9965127087872186,
-      "std": 0.004173926849498907
+      "mean": 0.9927838295812152,
+      "std": 0.007638382523501676
     },
     "recall": {
-      "mean": 0.9851851851851852,
-      "std": 0.014397412086037774
+      "mean": 0.9864197530864198,
+      "std": 0.01604938271604938
+    },
+    "specificity": {
+      "mean": 0.9881960784313726,
+      "std": 0.009638526435575568
     },
     "precision": {
-      "mean": 0.9913847178722535,
-      "std": 0.007803065249356622
+      "mean": 0.9925594121325829,
+      "std": 0.00607787026077992
     },
     "f1": {
-      "mean": 0.9881975638760284,
-      "std": 0.007691017735602878
-    },
-    "balanced_accuracy": {
-      "mean": 0.9857102396514161,
-      "std": 0.008622912798679324
+      "mean": 0.9894170290274472,
+      "std": 0.009333017439860326
     }
   },
   "all_models": [
     {
-      "Model": "Soft Voting Ensemble",
-      "Accuracy": 0.9848484848484849,
-      "AUC": 0.9971556523844105,
-      "Sensitivity": 0.9876543209876543,
-      "Specificity": 0.9803921568627451,
-      "Precision": 0.9876543209876543,
-      "F1": 0.9876543209876543
-    },
-    {
-      "Model": "LightGBM",
-      "Accuracy": 0.9848484848484849,
-      "AUC": 0.9947954490438151,
-      "Sensitivity": 0.9876543209876543,
-      "Specificity": 0.9803921568627451,
-      "Precision": 0.9876543209876543,
-      "F1": 0.9876543209876543
-    },
-    {
-      "Model": "XGBoost",
-      "Accuracy": 0.9848484848484849,
-      "AUC": 0.9886831275720165,
-      "Sensitivity": 0.9876543209876543,
-      "Specificity": 0.9803921568627451,
-      "Precision": 0.9876543209876543,
-      "F1": 0.9876543209876543
-    },
-    {
       "Model": "Gradient Boosting",
       "Accuracy": 0.9848484848484849,
-      "AUC": 0.9845376422173808,
+      "AUC": 0.9844468651658195,
       "Sensitivity": 0.9876543209876543,
       "Specificity": 0.9803921568627451,
       "Precision": 0.9876543209876543,
@@ -120,18 +98,18 @@
       "F1": 0.9845201238390093
     },
     {
-      "Model": "Extra Trees",
+      "Model": "Soft Voting Ensemble",
       "Accuracy": 0.9810606060606061,
-      "AUC": 0.9962176228516098,
+      "AUC": 0.9970951343500363,
       "Sensitivity": 0.9814814814814815,
       "Specificity": 0.9803921568627451,
       "Precision": 0.9875776397515528,
       "F1": 0.9845201238390093
     },
     {
-      "Model": "Hist Gradient Boosting",
+      "Model": "Extra Trees",
       "Accuracy": 0.9810606060606061,
-      "AUC": 0.9847494553376905,
+      "AUC": 0.9962176228516098,
       "Sensitivity": 0.9814814814814815,
       "Specificity": 0.9803921568627451,
       "Precision": 0.9875776397515528,
@@ -147,7 +125,7 @@
       "F1": 0.9781931464174455
     },
     {
-      "Model": "MLP Neural Network",
+      "Model": "MLP",
       "Accuracy": 0.9734848484848485,
       "AUC": 0.9889857177438877,
       "Sensitivity": 0.9753086419753086,
@@ -156,7 +134,7 @@
       "F1": 0.978328173374613
     },
     {
-      "Model": "SVC RBF",
+      "Model": "SVC",
       "Accuracy": 0.9621212121212122,
       "AUC": 0.9929799080125877,
       "Sensitivity": 0.9506172839506173,
